@@ -55,7 +55,7 @@ Le projet consiste à **personnaliser un fork de Kotatsu** (désassemblé avec `
 | Script | Ce qu'il fait |
 |---|---|
 | `palette_christus.py` | Palette bleu royal + or (thème clair et sombre), thème par défaut |
-| `rebrand_christus.py` | Rebranding complet « Kotatsu » → « Christus Webtoon » (35 fichiers de traductions) |
+| `rebrand_christus.py` | Rebranding complet « Mouhahaha🌝🌚 » → « Christus Webtoon » (35 fichiers de traductions) |
 | `design_v21.py` | Coins bulle (60dp), titres serif, covers arrondies |
 | `style_unique_v22.py` | Covers « feuille » asymétriques, barre de recherche bleu royal + or |
 | `signature_v23.py` | Couleur signature or sur tous les titres + gros en-têtes 24sp |
