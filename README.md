@@ -82,6 +82,5 @@ Le projet consiste à **personnaliser un fork de Kotatsu** (désassemblé avec `
 ---
 
 <p align="center">
-  <sub>Fait avec 💛 et ❤️ pour mes frères qui aiment les webtoons.<br/>
-  Basé sur le projet open-source <a href="https://github.com/kotatsuapp/kotatsu">Kotatsu</a> — merci aux développeurs originaux.</sub>
+  <sub>Fait avec 💛 et ❤️ pour mes frères qui aiment les webtoons.</sub>
 </p>
