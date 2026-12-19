@@ -8,7 +8,7 @@
 > Une app Android unique, basée sur le moteur open-source Kotatsu, avec la source **Ortega Scans** intégrée.
 
 <p align="center">
-  <a href="apk/Christus-Webtoon-2.3.0.apk"><img src="https://img.shields.io/badge/⬇️_TÉLÉCHARGER_L'APK-2.3.0_(20_Mo)-D4AF37?style=for-the-badge&labelColor=1565C0" alt="Télécharger l'APK"/></a>
+  <a href="apk/Christus-Webtoon-2.4.2.apk"><img src="https://img.shields.io/badge/⬇️_TÉLÉCHARGER_L'APK-2.3.0_(20_Mo)-D4AF37?style=for-the-badge&labelColor=1565C0" alt="Télécharger l'APK"/></a>
 </p>
 <p align="center">
   <i>👆 Clique sur le bouton doré ci-dessus pour télécharger l'application</i>
